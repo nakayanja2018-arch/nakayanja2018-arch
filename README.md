@@ -1,16 +1,57 @@
-## Hi there 👋
+# 👋 Hi, I'm Nsubuga Abdallah
 
-<!--
-**nakayanja2018-arch/nakayanja2018-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Laravel Developer | PHP Developer | Web Application Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a software developer based in Kampala, Uganda, passionate about building modern websites, business management systems, and web applications that solve real-world business problems.
+
+### 🚀 About Me
+
+- 💻 Laravel and PHP Developer
+- 🌐 Website and Web Application Development
+- 🗄️ Database Design and Management
+- 🛒 E-commerce Development
+- 📊 Business Management Systems
+- 🔧 System Administration and Development
+- 📍 Kampala, Uganda
+
+### 🛠️ Technologies & Tools
+
+- PHP
+- Laravel
+- MySQL
+- SQLite
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- Git & GitHub
+
+### 💼 Featured Projects
+
+**1. Havannah ICT Solutions**
+
+Business management and ICT solutions platform developed using Laravel.
+
+**2. Akashana Technologies Ltd**
+
+E-commerce and business management platform for electrical and electronic equipment.
+
+**3. Havannah Decoration Event**
+
+Event management, event bookings, equipment management and business administration system.
+
+### 🎯 My Goals
+
+- Build reliable and professional web applications.
+- Develop innovative business solutions.
+- Collaborate with developers worldwide.
+- Work on freelance and international software development projects.
+
+### 🤝 Let's Connect
+
+- GitHub: https://github.com/nakayanja2018-arch
+- Location: Kampala, Uganda
+
+**Building technology. Creating solutions. Delivering innovation.**
