@@ -1,3 +1,5 @@
+![Nsubuga Abdallah - Laravel and PHP Developer](developer-banner.png)
+
 # 👋 Hi, I'm Nsubuga Abdallah
 
 ### Laravel Developer | PHP Developer | Web Application Developer
