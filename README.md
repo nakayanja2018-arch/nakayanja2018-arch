@@ -1,3 +1,4 @@
+![Nsubuga Abdallah - Laravel & PHP Developer](developer-banner.png)
 ![Nsubuga Abdallah - Laravel and PHP Developer](developer-banner.png)
 
 # 👋 Hi, I'm Nsubuga Abdallah
